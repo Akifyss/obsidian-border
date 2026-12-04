@@ -5983,6 +5983,9 @@ body {
     padding: 4px 24px;
 }
 
+.is-phone .workspace-leaf-content[data-type="empty"] .empty-state-container{
+    display:none;
+}
 
 /* ====== workspace mod side====== */
 .nav-header {
